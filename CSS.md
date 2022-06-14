@@ -1,5 +1,6 @@
-CSS 選擇器是用來設置自己想要的HTML的元素。一個HTML的頁面，可以有許多不同的樣式。
+CSS 是用來設置自己想要的HTML的元素。一個HTML的頁面，可以有許多不同的樣式。(CSS不可以單獨使用)
 
+**CSS的選擇器**
 
 CSS的選擇器有五種 1.簡單選擇器 2.組合器選擇器 3.偽類選擇器 4.偽元素選擇器 5.屬性選擇器
 
@@ -114,5 +115,28 @@ CSS的選擇器有五種 1.簡單選擇器 2.組合器選擇器 3.偽類選擇�
 
 ::after偽元素可用於在元素內容之後插入一些內容。
 
+5.屬性選擇器
+
+可以對具有特定屬性或屬性值的 HTML 元素進行樣式設置。
+
+**CSS的顏色**
+
+與HTML類似無太大差異
+
+**CSS的邊距**
+
+CSS的邊距用於在元素周圍創建空間，在任何定義的邊界之外。
+
+margin可以編輯每一邊的邊距離，在後面接-top可改變頂部、 -right可改變右側、 -bottom可改變底部、 -left可改變可改變左側
+
+輸入
+![image](https://user-images.githubusercontent.com/99935197/173542911-dceab06f-6f51-4b64-b2f4-d7bbec275f14.png)
+
+輸出
+![image](https://user-images.githubusercontent.com/99935197/173542990-a3a073fc-f033-4192-b2f6-efc357e16428.png)
+
+**CSS的填充**
+
+用來縮短程式碼，在一個屬性中指定所有填充屬性。padding 填充順序是 1. padding-top 2.padding-right 3.padding-bottom 4.padding-left
 
 
