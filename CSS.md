@@ -67,10 +67,39 @@ CSS的選擇器有五種 1.簡單選擇器 2.組合器選擇器 3.偽類選擇�
 ```
  3.偽類選擇器 
 
-偽類選擇器用來定義元素的特殊狀態。
+偽類選擇器用來定義元素的特殊狀態。底下簡單介紹幾種偽類選擇器。(偽類是一個冒號)
 
-::first-letter偽元素用於為文本的第一個字或字母添加特殊的樣式。
+:hover在 <div> 元素上
 
+輸入
+![image](https://user-images.githubusercontent.com/99935197/173529705-29a1ae9e-3efc-4f41-9af7-d8661bf078ec.png)
+
+輸出一
+![image](https://user-images.githubusercontent.com/99935197/173529980-3afddf34-14c4-4c69-a04c-20bf0a742f0c.png)
+
+輸出二
+![image](https://user-images.githubusercontent.com/99935197/173529933-def586dd-e119-4dd8-9825-720b2b0c442f.png)
+
+:first-child 可以改變第一個匹配到p元素的第一個子元素所以數字的1和3會改變
+
+輸入
+![image](https://user-images.githubusercontent.com/99935197/173532161-ced9f684-00fb-4b89-8874-8e57a3fed813.png)
+
+輸出
+
+4.偽元素選擇器
+
+偽元素用於設置元素的指定部分的樣式。底下簡單介紹幾種偽元素選擇器。(偽元素類是兩個冒號)
+
+::first-letter偽元素用於為文本的第一個字或字母添加特殊的樣式。(可改變文字顏色、文字背景顏色、字體等等)
+
+輸入
 ![image](https://user-images.githubusercontent.com/99935197/173526646-5d9942f2-6862-455b-914a-29c492d3b1e7.png)
 
+輸出
+![image](https://user-images.githubusercontent.com/99935197/173527041-6b5ee809-fe0d-4fd5-baa8-5759ac9b2047.png)
+
+::first-line偽元素用於為文本的第一行添加特殊樣式。(可改變文字顏色、文字背景顏色、字體等等)
+::before偽元素可用於在元素內容之前插入一些內容。(before和after，多了可加入圖片)
+::after偽元素可用於在元素內容之後插入一些內容。
 
