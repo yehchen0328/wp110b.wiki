@@ -84,10 +84,51 @@ JavaScript 可以使用該document.getElementById(id)方法。該id屬性定義 
 
 **JavaScript 語法**
 
+
 JavaScript 使用關鍵字var, let和const可以儲存設定值
+
 
 let x; x=1;所以x被指定為1
 
-JavaScript 使用算術運算符+ - * / 來 計算值
+
+JavaScript 使用算術運算符+ - * / % 來 計算值
+
+(+)可將質相加，(-)可將質相減，(*)可將質相乘，(/)可將質相除，(%)可將質變成除法餘數。
+
 
 JavaScript 使用斜線(/)來表示註釋從/*程式碼*/之間被視為註釋。
+
+
+所有 JavaScript 程式碼都區分大小寫。 如果大小寫不同視為兩種東西。
+
+**JavaScript 函數**
+
+JavaScript 函數是設計用於執行特定任務的代碼塊。以下說明幾種例子
+
+**return**
+
+當 JavaScript 到達一個return語句時，函數將停止執行。
+
+**()**
+
+使用上面的示例，toCelsius引用函數對象，並利用toCelsius ()引用函數結果。
+
+**function**
+
+JavaScript 函數是用function關鍵字定義的，後跟一個name，然後是括號()。
+
+
+**JavaScript 隨機**
+
+JavaScript 隨機Math.random(x , y)讓數值在大於x和小於y之間的隨機數進行。
+
+
+**JavaScript 循環**
+
+**for**
+
+for 多次循環一段程式碼。
+
+**while**
+
+while在指定條件為真時，循環程式碼。
