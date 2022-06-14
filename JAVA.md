@@ -85,21 +85,22 @@ JavaScript 可以使用該document.getElementById(id)方法。該id屬性定義 
 **JavaScript 語法**
 
 
-JavaScript 使用關鍵字var, let和const可以儲存設定值
+**JavaScript 使用關鍵字var, let和const可以儲存設定值**
 
 
 let x; x=1;所以x被指定為1
 
 
-JavaScript 使用算術運算符+ - * / % 來 計算值
+**JavaScript 使用算術運算符+ - * / % 來 計算值**
+
 
 (+)可將質相加，(-)可將質相減，(*)可將質相乘，(/)可將質相除，(%)可將質變成除法餘數。
 
 
-JavaScript 使用斜線(/)來表示註釋從/*程式碼*/之間被視為註釋。
+**JavaScript 使用斜線(/)來表示註釋從/*程式碼*/之間被視為註釋。**
 
 
-所有 JavaScript 程式碼都區分大小寫。 如果大小寫不同視為兩種東西。
+**所有 JavaScript 程式碼都區分大小寫。 如果大小寫不同視為兩種東西。**
 
 **JavaScript 函數**
 
